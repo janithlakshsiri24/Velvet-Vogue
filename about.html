@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us Wireframe</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: #000;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #000;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-icons {
+            display: flex;
+            gap: 15px;
+        }
+        .page-header {
+            height: 300px;
+            background-color: #ccc;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+        .page-header h1 {
+            font-size: 48px;
+            margin: 0 0 10px;
+        }
+        .breadcrumb {
+            color: #fff;
+        }
+        .section {
+            padding: 50px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .about-image {
+            height: 350px;
+            background-color: #ddd;
+        }
+        .about-content h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .about-content p {
+            margin-bottom: 15px;
+        }
+        .cta-btn {
+            padding: 10px 20px;
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .value-card {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .value-icon {
+            height: 50px;
+            background-color: #999;
+            margin-bottom: 10px;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .team-member-card {
+            text-align: center;
+        }
+        .team-member-image {
+            height: 250px;
+            background-color: #ddd;
+            margin-bottom: 10px;
+        }
+        .team-member-name {
+            font-weight: bold;
+        }
+        .team-member-title {
+            font-size: 14px;
+            color: #555;
+        }
+        footer {
+            background-color: #000;
+            color: #fff;
+            padding: 40px 0;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 20px;
+        }
+        .footer-logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .footer-links ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .footer-links li a {
+            color: #ccc;
+            text-decoration: none;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="container">
+        <div class="logo">VELVET VOGUE</div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>Shop</li>
+                <li>Categories</li>
+                <li>Blog</li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <span>🛒</span>
+            <span>👤</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>About Us</h1>
+            <div class="breadcrumb">Home / About</div>
+        </section>
+
+        <section class="section container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2025, Velvet Vogue began as a small boutique with a big vision: to redefine fashion with timeless elegance and contemporary style. What started as a single store has now blossomed into a beloved brand known for its quality craftsmanship and unique designs.</p>
+                    <p>At Velvet Vogue, we believe that fashion should be an expression of individuality. Our collections are carefully curated to offer trendy casualwear and formal wear that allows young adults to express their identity through their style.</p>
+                    <a href="#" class="cta-btn">Shop Our Collection</a>
+                </div>
+                <div class="about-image"></div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2 class="section-title">Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Quality Craftsmanship</h3>
+                    <p>We take pride in the quality of our garments, using only the finest materials and paying attention to every detail in our craftsmanship.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Sustainability</h3>
+                    <p>We're committed to sustainable practices, from sourcing eco-friendly materials to minimizing waste in our production processes.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Customer Satisfaction</h3>
+                    <p>Your satisfaction is our priority. We strive to provide exceptional service and products that exceed your expectations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2 class="section-title">Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member-card">
+                    <div class="team-member-image"></div>
+                    <div class="team-member-name">John Finlo</div>
+                    <div class="team-member-title">Founder & CEO</div>
+                </div>
+                <div class="team-member-card">
+                    <div class="team-member-image"></div>
+                    <div class="team-member-name">Kate McKenna</div>
+                    <div class="team-member-title">Creative Director</div>
+                </div>
+                <div class="team-member-card">
+                    <div class="team-member-image"></div>
+                    <div class="team-member-name">Joshua Pearce</div>
+                    <div class="team-member-title">Head of Design</div>
+                </div>
+                <div class="team-member-card">
+                    <div class="team-member-image"></div>
+                    <div class="team-member-name">Ruben Cervantes</div>
+                    <div class="team-member-title">Marketing Director</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">VELVET VOGUE</div>
+                    <p>Redefining fashion with timeless elegance and contemporary style.</p>
+                    <div>
+                        <a href="#">FB</a> <a href="#">TW</a> <a href="#">IG</a> <a href="#">PI</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2025 Velvet Vogue. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
